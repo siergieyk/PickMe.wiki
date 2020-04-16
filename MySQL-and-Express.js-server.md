@@ -11,8 +11,11 @@ Express pulls data from the MySQL database and creates a JSON file that is being
 lines 10,11,12,13
   
 host: 'localhost'
+
 user: 'root'
-password: 'root'    
+
+password: 'root'
+
 database: 'PickMe'
 
 2. Run **npm install** in the **server** folder.
