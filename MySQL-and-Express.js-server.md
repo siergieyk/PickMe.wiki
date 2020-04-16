@@ -11,7 +11,7 @@ Express pulls data from the MySQL database and creates a JSON file that is being
 lines 10,11,12,13
   
 host: 'localhost'
-user: 'root'    
+user: 'root'
 password: 'root'    
 database: 'PickMe'
 
