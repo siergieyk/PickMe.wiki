@@ -9,7 +9,7 @@ Express pulls data from the MySQL database and creates a JSON file that is being
 # How to activate Server.
 1. Go to the **index.js** in the **server** folder, and update your MySQL credentials.
 lines 10,11,12,13
-   
+  
 host: 'localhost'
 user: 'root'    
 password: 'root'    
