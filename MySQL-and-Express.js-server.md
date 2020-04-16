@@ -10,10 +10,13 @@ Express pulls data from the MySQL database and creates a JSON file that is being
 1. Go to the **index.js** in the **server** folder, and update your MySQL credentials.
 lines 10,11,12,13
   
-host: 'localhost'
+**host: 'localhost'
+
 user: 'root'
+
 password: 'root'
-database: 'PickMe'
+
+database: 'PickMe'**
 
 2. Run **npm install** in the **server** folder.
 3. Go to the **server** folder via command line and run **node index.js** command.
