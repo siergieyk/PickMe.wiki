@@ -15,7 +15,7 @@
     * **Allowed Web Origins**: http://localhost:8081
 
 ## 2. Add Authentication credentials to the 
-* From **SETTINGS** in Auth0 cope:
+* From **SETTINGS** in Auth0 copy:
   * **Domain**
   * **Client ID**
 * Go to **react-front-end/src/components/auth0-context.js**
