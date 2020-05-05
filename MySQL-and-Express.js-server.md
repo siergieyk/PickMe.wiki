@@ -20,6 +20,6 @@ lines **2,3,4,5**
 
 2. Run **npm install** in the **server** folder.
 3. Go to the **server-back-end** folder via command line and run **node server.js** command.
-4. Your server is running on port 8080**localhost:8080**
+4. Your server is running on port 8080, **localhost:8080**
 
 5. Now start react-front-end.
