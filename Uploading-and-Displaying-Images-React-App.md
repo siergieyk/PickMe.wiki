@@ -1,3 +1,6 @@
+![Upload image form](https://github.com/Yozelinm/yoz-repo/blob/master/Screen%20Shot%202020-05-14%20at%204.38.56%20PM.png)
+
+
 # **There are 3 states to this feature:**
 
 1. Loading state where the images are being uploaded
